@@ -12,4 +12,4 @@ with $\sum w_i = 1, w_i >= 0 \forall i$ and $D=[Vec(\log X_1)...Vec(\log X_N)]$,
 
 The above is a quadratic optimization problem, however weights in the `w` vector are constrained continuous variables, thus complicating the use of the `IntegerToBinary` method.
 
-Both training and classification are performed in one step and thus the inconvenience of this method is that the equation must be solved for each new trial that needs to be classified. While potentially slower this version of the MDM algorithm could produce better results. 
+Both training and classification are performed in one step and thus the inconvenience of this method is that the equation must be solved for each new trial that needs to be classified. While potentially slower this Quantum optimized version of the MDM algorithm could produce better results. 
