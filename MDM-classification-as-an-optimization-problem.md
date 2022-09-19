@@ -1,4 +1,4 @@
-The MDM algorithm [@barachant_multiclass_2012] consists in finding the minimum distance between a trial and a class prototype before labeling the trial with the prototype which is the closest to the trial. It is a decision optimization problem that can be solved using Qiskit's QAOA, at condition of 1) it is provided in the form of a docplex model and, 2) it is quadratic, unconstrained and, contains only binary variables.
+The MDM algorithm [@barachant_multiclass_2012] consists in finding the minimum distance between a trial and a class prototype before labeling the trial with class that is the closest to the trial. It is a decision optimization problem that can be solved using Qiskit's QAOA, at condition of 1) it is provided in the form of a docplex model and, 2) it is quadratic, unconstrained and, contains only binary variables.
 
 The MDM algoritm, based on Log-Euclidian metric for example has the following expression [@zhao_convex_2019]: 
 
