@@ -4,7 +4,7 @@ To calculate the mean we need to select a "distance" and provide an optimizer. F
 
 PyRiemann-qiskit uses a wrapper around QAOA optimizer (class NaiveQAOAOptimizer) that rounds covariance matrices to a certain precision and converts each resulting integer to binary. The implementation is based on Qiskit’s IntegerToBinary, a bounded-coefficient encoding method. But QAOA is limited to solving of QUBO problems, that is, problems with unconstrained and binary variables only. Binary variables means that a matrix can contain only 0 and 1 as values.
 
-Complexity of the QAOA optimizer raises as a function of the matrix size and the coefficient, and hence it is best adapted to covariance matrices having a limited number of channels, with naturally bounded and “differentiable” values.
+Complexity of the QAOA optimizer raises as a function of the size of covariance matrices. This depends on the number of input channels in the input time epoch. It is best adapted for covariance matrices with naturally bounded and “differentiable” values.
 
 Here is an example code:
 
