@@ -1,4 +1,4 @@
-The MDM algorithme uses a "mean". This is computing the barycenter of all covariance matrices that represent the input signal epochs. The idea is to formulate the calculation of the mean as an optimization problem.
+The MDM algorithm calculates a "mean" in its "training" phase for each class. This is computing the barycenter of all covariance matrices that represent the input signal epochs. The idea is to formulate the calculation of the mean as an optimization problem.
 
 To do that the PyRiemann-qiskit relies on Qiskit implementation of QAOA (Quantum Approximate Optimization Algorithm). But QAOA is limited to the solving of QUBO problems, that is, problems with unconstrained and binary variables only. Binary variables means that a matrix can contain only 0 and 1 as values.
 
