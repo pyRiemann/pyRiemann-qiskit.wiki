@@ -26,3 +26,38 @@ To do so, go to `Settings > Secret` and then add a secret call `FIREBASE_CERTIFI
 Before pasting your JSON credential as a value for this secret, it is necessary to inline it and replaces r'\n' with '\n' in the `private_key` field.
 More detail [here](https://stackoverflow.com/questions/73917887/solved-firebase-credentials-as-python-environment-variables-could-not-deserial).
 
+# Use the cache!
+
+Follow the implementation use for the `tests/test_utils_firebase.py` to use the cache:
+
+```
+def test_cache(get_dataset):
+    def dataset_gen():
+        return get_dataset(n_samples=10, n_features=5,
+                           n_classes=2, type="rand")
+
+    dataset = MockDataset(dataset_gen, n_subjects=3)
+    pipeline = make_pipeline(StandardScaler(), SVC(C=3.0))
+    cache = Cache(str(dataset), pipeline, mock_data={})
+    scores = {}
+
+    for subject in dataset.subjects_:
+        X, y = dataset.get_data(subject)
+        pipeline.fit(X, y)
+        y_pred = pipeline.predict(X)
+
+        cache.add(subject, y, y_pred)
+        score = balanced_accuracy_score(y, y_pred)
+        scores[subject] = score
+
+    for subject in dataset.subjects_:
+        y, y_pred = cache.get_result(subject)
+        score = balanced_accuracy_score(y, y_pred)
+        assert score == scores[subject]
+```
+
+# Additional notes
+
+The `FirebaseConnector` and `Cache` classes inside `pyriemann_qiskit.utils` admit a `mock_data` parameter for testing purposes or if you want to use a local dictionary instead of a remote database.
+In this case, the dictionary provided in the `mock_data` parameter will be used and no connection is required to Firebase.
+
