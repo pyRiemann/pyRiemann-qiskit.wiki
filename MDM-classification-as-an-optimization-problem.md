@@ -12,7 +12,7 @@ with $\sum w_i = 1, w_i >= 0 \forall i$ and $D=[Vec(\log X_1)...Vec(\log X_N)]$,
 
 Note that the equation above is a quadratic optimization problem. However, weights in the `w` vector are constrained continuous variables, thus complicating the use of the `IntegerToBinary` method (see [Quantum Optimized Riemannian mean](https://github.com/pyRiemann/pyRiemann-qiskit/wiki/Quantum-optimized-Riemannian-mean)).
 
-In addition, the equation must be solved for each new trial that needs to be classified. The complexity of determining the correct weight to minimize the equation varies as a function of the number of classes and the upper bound coefficient which is used for the `IntegerToBinary` method (the higher this coefficient, the higher the complexity). While potentially slower, this quantum-optimized version of the MDM algorithm _could _produce better results, especially in cases where classical computation fails.
+In addition, the equation must be solved for each new trial that needs to be classified. The complexity of determining the correct weight to minimize the equation varies as a function of the number of classes and the upper bound coefficient which is used for the `IntegerToBinary` method (the higher this coefficient, the higher the complexity). While potentially slower, this quantum-optimized version of the MDM algorithm _could_ produce better results, especially in cases where classical computation fails.
 
 ## References
 
