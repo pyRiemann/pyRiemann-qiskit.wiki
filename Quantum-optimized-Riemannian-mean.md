@@ -3,6 +3,7 @@ The MDM algorithm calculates a "mean" in its "training" phase for each class. Th
 To calculate the mean we need to select a "distance" and provide an optimizer:
 * for the distance we provide a convex model based on frobenius distance (python method `fro_mean_convex`)
 * for the optimizer `pyRiemann-qiskit` relies on Qiskit implementation of QAOA (Quantum Approximate Optimization Algorithm). 
+
 To test the convex model, we also provide a wrapper of the classical optimizer [CobylaOptimizer](https://qiskit.org/documentation/stubs/qiskit.algorithms.optimizers.COBYLA.html) (available in Qiskit).
 
 `pyRiemann-qiskit` uses a wrapper around QAOA optimizer (class `NaiveQAOAOptimizer`) that rounds covariance matrices to a certain precision and converts each resulting integer to binary. The implementation is based on Qiskit’s `IntegerToBinary`, a bounded-coefficient encoding method. However, QAOA is limited to te solving of QUBO problems, that is, problems with unconstrained and binary variables only. _Binary variables_ means that a matrix can contain only 0 and 1 as values.
