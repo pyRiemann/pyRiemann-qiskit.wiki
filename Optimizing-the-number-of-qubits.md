@@ -39,22 +39,23 @@ The size of the square matrix in the pipeline is:
 The number of components has to be lower than the number of columns or rows of the covariance matrices.
 
 When QAOA is selected as an optimizer (quantum simulation or real quantum), 
-the optimizer also applies an additional modification to the size of the matrix.
-The size of the matrix then depends on the `upper_bound` parameter passed to the `NaiveQAOAOptimizer` optimizer.
-To find the resulting matrix size, you have to:
+the optimizer also applies an additional modification to the size of the matrix. This is needed because we need to encode each element in the matrix to be used in QAOA. The size of the matrix then depends on the `upper_bound` parameter passed to the `NaiveQAOAOptimizer` optimizer.
 
-1) Convert the `upper_bound` to binary. By default `upper_bound` is 7, that is, 111.
-2) Then you take the number of digits (111 = 3 digits).
-3) You multiply the number of elements in the matrix after Whitening by the number of digits: 
+The number of elements of the final matrices produced equals the number of qubits required.
+
+1) We take the size of the matrix after Whitening as `n`
+2) Convert the `upper_bound` to binary. By default `upper_bound` is 7, that is, 111.
+3) Then we take the `number of digits` (111 = 3 digits) as `m`
+4) You multiply the `number of elements in the matrix` after Whitening by the `number of digits`: 
 
 ```
-total_number_elements = elements_after_whitening * digits
+total_number_elements = n * n * m
 ```
 
 So here:
 
 ```
-number of qubits needed = 2 x 2 x 3 = 12
+number of qubits needed = 2 * 2 * 3 = 12
 ```
 
 The table below gives some of the possible combinations.
