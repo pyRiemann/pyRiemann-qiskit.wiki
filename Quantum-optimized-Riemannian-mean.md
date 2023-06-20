@@ -50,14 +50,23 @@ make_pipeline(
      MDM(metric={"mean": "convex", "distance": "euclid"})
 )
 ```
+The pipeline does:
+* XDawn is a method for pre-processing the input data to covariances matrices that is designed to improve the signal to signal + noise ratio 
+* [Whitening](https://pyriemann.readthedocs.io/en/latest/generated/pyriemann.preprocessing.Whitening.html) for unsupervised dimension reduction (similar to PCA, but for SPD matrices)
 
-The size of a matrix in the pipeline is:
-- 4x4 after XdawnCovariances (`nfilter * 4`)
-- 2x2 after Whitening (because `n_components` is 2).
+In order for the pipeline to be executed on real quantum computer we need to optimize the number of used qubits. 
+
+The number of qubits depends on 2 factors:
+* the size of the matrices being processed
+* the encoding of the matrices which is required for the QAOA
+
+The size of the square matrix in the pipeline is:
+- 4 x 4 (`nfilter * 4`) after XdawnCovariances because 1 filter x 4 = size of 4 for the matrix 
+- 2 x 2 after Whitening (because `n_components` is 2)
 The number of components has to be lower than the number of columns or rows of the covariance matrices.
 
 When QAOA is selected as an optimizer (quantum simulation or real quantum), 
-the optimizer also applied an additional modification to the size of the matrix.
+the optimizer also applies an additional modification to the size of the matrix.
 The size of the matrix then depends on the `upper_bound` parameter passed to the `NaiveQAOAOptimizer` optimizer.
 To find the resulting matrix size, you have to:
 
