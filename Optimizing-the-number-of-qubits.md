@@ -52,7 +52,7 @@ The number of elements of the final matrices produced equals the number of qubit
 total_number_elements = n * n * m
 ```
 
-So here:
+So here for XDawnFilter =1, Whitening =2 and Upper Bound = 7:
 
 ```
 number of qubits needed = 2 * 2 * 3 = 12
