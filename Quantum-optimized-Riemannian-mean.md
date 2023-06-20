@@ -31,6 +31,8 @@ assert score.mean() > 0
 If the MDM method is supplied with "convex" metric it will automatically use the `fro_mean_convex` method for computing the mean.
 The default optimizer for the `fro_mean_convex` method is the Cobyla optimizer.
 
+Please check [Optimizing the number of qubits](Optimizing-the-number-of-qubits)
+
 
 
 
