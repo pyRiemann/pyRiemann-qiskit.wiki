@@ -57,7 +57,7 @@ So here:
 ```
 number of qubits needed = 2 * 2 * 3 = 12
 ```
-# Reducing the number if qubits required
+# Reducing the number of qubits required
 
 This is done by dimension reduction which decreases the size of the matrices used in the pipeline and decreasing the `upper_bound` parameter. Both can lead to data precision loss and lower classification performance. 
 
