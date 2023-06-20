@@ -1,7 +1,7 @@
-# Example with QuantumMDMWithRiemannianPipeline
+In order for a pipeline to be executed on real quantum computer we need to optimize the number of used qubits.
+If we use the QAOA in emulatyion mode then it provide the 12 qubits, otherwise the execution might fail if the real quantum computer has less than the 12 qubits requsted.
 
-You can also use the QuantumMDMWithRiemannianPipeline pipeline :
-
+Let's take an example using QuantumMDMWithRiemannianPipeline pipeline :
 ```
 QuantumMDMWithRiemannianPipeline(
     convex_metric="mean", quantum=True
@@ -20,8 +20,6 @@ make_pipeline(
 The pipeline does:
 * XDawn is a method for pre-processing the input data to covariances matrices that is designed to improve the signal to signal + noise ratio 
 * [Whitening](https://pyriemann.readthedocs.io/en/latest/generated/pyriemann.preprocessing.Whitening.html) for unsupervised dimension reduction (similar to PCA, but for SPD matrices)
-
-In order for the pipeline to be executed on real quantum computer we need to optimize the number of used qubits. 
 
 The number of qubits depends on 2 factors:
 * the size of the matrices being processed
@@ -48,7 +46,7 @@ total_number_elements = elements_after_whitening * digits
 So here:
 
 ```
-total_number_elements = 2 x 2 x 3 = 12
+number of qubits needed = 2 x 2 x 3 = 12
 ```
 
 The table below gives some of the possible combinations.
