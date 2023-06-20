@@ -4,7 +4,7 @@ In order for a pipeline to be executed on real quantum computer we need to optim
 * how the number of qubits is calculated
 * how to change (usually reduce) the number of qubits needed 
 
-If we use the QAOA in emulation mode then it will always provide the needed number of qubits, but the execution will fail if the real quantum computer has less than than the number of qubits requested by our pipeline.
+If we use the QAOA in emulation mode then it will always provide the needed number of qubits, but the execution will fail if the real quantum computer has less than the number of qubits requested by our pipeline.
 
 # Example pipeline
 Let's take an example using QuantumMDMWithRiemannianPipeline pipeline :
@@ -57,6 +57,9 @@ So here:
 ```
 number of qubits needed = 2 * 2 * 3 = 12
 ```
+# Reducing the number if qubits required
+
+This is done by dimension reduction which decreases the size of the matrices used in the pipeline and decreasing the `upper_bound` parameter. Both can lead to data precision loss and lower classification performance. 
 
 The table below gives some of the possible combinations.
 
