@@ -1,6 +1,4 @@
-# Troubleshooting
-
-## Version of pyRiemann not updated
+# Version of pyRiemann not updated
 
 There is a known issue when you install `pyRiemann-qiskit` in an environment where there
 is already `pyRiemann` installed. In such a case, the `pyRiemann` version is not updated.
@@ -12,7 +10,7 @@ pip uninstall pyriemann
 pip install pyriemann@git+https://github.com/pyRiemann/pyRiemann#egg=pyriemann
 ```
 
-## Firebase admin not loading
+# Firebase admin not loading
 
 In some environments, the Firebase admin module is not loaded. There is two reasons:
 
