@@ -1,6 +1,6 @@
-Dataset bi2012: 
-Averaging the session performance:
-                  score         time
-pipeline
-RG+LDA         0.882126     0.187925
-RG+QuantumSVM  0.786247  1119.104370
+Results:
+
+| Dataset | Pipeline | Is Cross Subject | First n subjects | score | time |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| bi2012 | RG+LDA | ? | ? | 0.882126 | 0.187925 |
+| bi2012 | RG+QuantumSVM | ? | ? | 0.786247 | 1119.104370 |
