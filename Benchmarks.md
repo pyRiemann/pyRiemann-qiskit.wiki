@@ -9,6 +9,8 @@ Results:
 | BI_Il| XdawnCov+TsLDA | MOABB WithinSession | 59 | 0.779 | 1.93 | |
 | BI_Il| XdawnCov+TsSVC | MOABB WithinSession | 59 | 0.766 | 1.96 | |
 | BI_Il| ERPCov+CvxMDM+Dist | MOABB WithinSession | 59 | 0.583 | 247.41 | |
+| BI_Il| XdawnCov+TsQSVC | MOABB WithinSession | 59 | 0.690 | 12.64 | |
+| BI_Il| ERPCov+QMDM+Dist | MOABB WithinSession | 59 | 0.553 | 197.97 | |
 | bi2013a | RG+LDA | MOABB WithinSession | 5 | 0.912 | 0.14 | n_components=10 |
 | bi2013a | RG+QuantumSVM | MOABB WithinSession | 5 | 0.864 | 5.91 | Qiskit Aer 0.13.1 (state vector), Qiskit ML 0.6.1,  shots=512, nfilter=2, PCA(n_components=10)|
 | bi2013a | RG+ClassicalSVM | MOABB CrossSubject| 10 |  0.636 | 14.4 |PCA(n_components=10)|
