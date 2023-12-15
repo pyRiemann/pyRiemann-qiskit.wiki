@@ -11,6 +11,6 @@ Results:
 | BI_Il| ERPCov+CvxMDM+Dist | MOABB WithinSession | 59 | 0.583 | 247.41 | |
 | bi2013a | RG+LDA | MOABB WithinSession | 5 | 0.912 | 0.14 | n_components=10 |
 | bi2013a | RG+QuantumSVM | MOABB WithinSession | 5 | 0.864 | 5.91 | Qiskit Aer 0.13.1 (state vector), Qiskit ML 0.6.1,  shots=512, nfilter=2, PCA(n_components=10)|
-| bi2013a | RG+ClassicalSVM | MOABB CrossSubjectEvaluation| 10 |  0.636 | 14.4 |PCA(n_components=10)|
-| bi2013a | RG+LDA | MOABB CrossSubjectEvaluation| 10 | 0.78 | 2.75 |PCA(n_components=10)|
-| bi2013a | RG+QuantumSVM | MOABB CrossSubjectEvaluation| 10 | 0.625 | 1532.92 | Qiskit Aer 0.13.1 (state vector),Qiskit ML 0.6.1,shots=512, nfilter=2, PCA(n_components=10)|
+| bi2013a | RG+ClassicalSVM | MOABB CrossSubject| 10 |  0.636 | 14.4 |PCA(n_components=10)|
+| bi2013a | RG+LDA | MOABB CrossSubject| 10 | 0.78 | 2.75 |PCA(n_components=10)|
+| bi2013a | RG+QuantumSVM | MOABB CrossSubject| 10 | 0.625 | 1532.92 | Qiskit Aer 0.13.1 (state vector),Qiskit ML 0.6.1,shots=512, nfilter=2, PCA(n_components=10)|
