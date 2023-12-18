@@ -14,15 +14,15 @@ Results:
 | BI_Il| Vot+QMDM+Dist+Mean | MOABB WithinSession | 59 | 0.56 | 96.74 | |
 | BI_Il| Judge_QMDM_MDM_TsLDA | MOABB WithinSession | 59 | 0.707 | 463.12 | |
 | bi2013a | RG+LDA | MOABB WithinSession | 5 | 0.912 | 0.14 | n_components=10 |
-| bi2013a | RG+QuantumSVM | MOABB WithinSession | 5 | 0.864 | 5.91 | Qiskit Aer 0.13.1 (state vector), Qiskit ML 0.6.1,  shots=512, nfilter=2, PCA(n_components=10)|
+| bi2013a | RG+QuantumSVM | MOABB WithinSession | 5 | 0.864 | 5.91 | Qiskit Aer 0.12.2 (state vector), Qiskit ML 0.6.1,  shots=512, nfilter=2, PCA(n_components=10)|
 | bi2013a | RG+ClassicalSVM | MOABB CrossSubject| 10 |  0.636 | 14.4 |PCA(n_components=10)|
 | bi2013a | RG+LDA | MOABB CrossSubject| 10 | 0.78 | 2.75 |PCA(n_components=10)|
-| bi2013a | RG+QuantumSVM | MOABB CrossSubject| 10 | 0.625 | 1532.92 | Qiskit Aer 0.13.1 (state vector),Qiskit ML 0.6.1,shots=512, nfilter=2, PCA(n_components=10)|
+| bi2013a | RG+QuantumSVM | MOABB CrossSubject| 10 | 0.625 | 1532.92 | Qiskit Aer 0.12.2 (state vector),Qiskit ML 0.6.1,shots=512, nfilter=2, PCA(n_components=10)|
 | BNCI2015003 | RG+ClassicalSVM | MOABB CrossSubject| 8 |  0.5 | 52.48 |PCA(n_components=10)|
 | BNCI2015003 | RG+LDA | MOABB CrossSubject| 8 | 0.57 | 4.43 |PCA(n_components=10)|
-| BNCI2015003 | RG+QuantumSVM | MOABB CrossSubject| 8 | 0.49 | 3330.92 | Qiskit Aer 0.13.1 (state vector),Qiskit ML 0.6.1,shots=2048, nfilter=2, PCA(n_components=10)|
+| BNCI2015003 | RG+QuantumSVM | MOABB CrossSubject| 8 | 0.49 | 3330.92 | Qiskit Aer 0.12.2 (state vector),Qiskit ML 0.6.1,shots=2048, nfilter=2, PCA(n_components=10)|
 | bi2015a| RG+ClassicalSVM | MOABB WithinSession| 20 |  0.08 | 52.48 |PCA(n_components=10)|
 | bi2015a| RG+LDA | MOABB WithinSession| 20 | 0.92 | 0.07 |PCA(n_components=10)|
-| bi2015a| RG+QuantumSVM | MOABB WithinSession| 20 | 0.85 | 1.97 | Qiskit Aer 0.13.1 (state vector),Qiskit ML 0.6.1,shots=512, nfilter=2, PCA(n_components=10)|
+| bi2015a| RG+QuantumSVM | MOABB WithinSession| 20 | 0.85 | 1.97 | Qiskit Aer 0.12.2 (state vector),Qiskit ML 0.6.1,shots=512, nfilter=2, PCA(n_components=10)|
 
 
