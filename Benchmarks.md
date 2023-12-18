@@ -21,8 +21,8 @@ Results:
 | BNCI2015003 | RG+ClassicalSVM | MOABB CrossSubject| 8 |  0.5 | 52.48 |PCA(n_components=10)|
 | BNCI2015003 | RG+LDA | MOABB CrossSubject| 8 | 0.57 | 4.43 |PCA(n_components=10)|
 | BNCI2015003 | RG+QuantumSVM | MOABB CrossSubject| 8 | 0.49 | 3330.92 | Qiskit Aer 0.13.1 (state vector),Qiskit ML 0.6.1,shots=2048, nfilter=2, PCA(n_components=10)|
-| BNCI2015003 | RG+ClassicalSVM | MOABB CrossSubject| 20 |  0.08 | 52.48 |PCA(n_components=10)|
-| BNCI2015003 | RG+LDA | MOABB CrossSubject| 20 | 0.92 | 0.07 |PCA(n_components=10)|
-| BNCI2015003 | RG+QuantumSVM | MOABB CrossSubject| 20 | 0.85 | 1.97 | Qiskit Aer 0.13.1 (state vector),Qiskit ML 0.6.1,shots=512, nfilter=2, PCA(n_components=10)|
+| bi2015a| RG+ClassicalSVM | MOABB CrossSubject| 20 |  0.08 | 52.48 |PCA(n_components=10)|
+| bi2015a| RG+LDA | MOABB CrossSubject| 20 | 0.92 | 0.07 |PCA(n_components=10)|
+| bi2015a| RG+QuantumSVM | MOABB CrossSubject| 20 | 0.85 | 1.97 | Qiskit Aer 0.13.1 (state vector),Qiskit ML 0.6.1,shots=512, nfilter=2, PCA(n_components=10)|
 
 
