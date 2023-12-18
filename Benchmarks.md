@@ -13,6 +13,7 @@ Results:
 | BI_Il| ERPCov+QMDM+Dist | MOABB WithinSession | 59 | 0.553 | 197.97 | |
 | BI_Il| Vot+QMDM+Dist+Mean | MOABB WithinSession | 59 | 0.56 | 96.74 | |
 | BI_Il| Judge_QMDM_MDM_TsLDA | MOABB WithinSession | 59 | 0.707 | 463.12 | |
+| BI_Il| Vot+QMDM+MDM | MOABB WithinSession | 59 | 0.706 | 90.45 | |
 | bi2013a | RG+LDA | MOABB WithinSession | 5 | 0.912 | 0.14 | n_components=10 |
 | bi2013a | RG+QuantumSVM | MOABB WithinSession | 5 | 0.864 | 5.91 | XFeatureMap, Qiskit Aer 0.12.2 (state vector), Qiskit ML 0.6.1,  shots=512, nfilter=2, PCA(n_components=10)|
 | bi2013a | RG+ClassicalSVM | MOABB CrossSubject| 10 |  0.636 | 14.4 |PCA(n_components=10)|
