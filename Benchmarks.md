@@ -26,4 +26,10 @@ Results:
 | bi2015a| RG+LDA | MOABB WithinSession| 20 | 0.92 | 0.07 |PCA(n_components=10)|
 | bi2015a| RG+QuantumSVM | MOABB WithinSession| 20 | 0.85 | 1.97 | XFeatureMap, Qiskit Aer 0.12.2 (state vector),Qiskit ML 0.6.1,shots=512, nfilter=2, PCA(n_components=10)|
 
+| bi2013a| QuantumMDM (mean=convex/distance=euclid) | MOABB WithinSession| 2 | 0.62 | 20.0 |Quantum = True, upper_bound=7, Qiskit Aer 0.12.2 (state vector), Qiskit ML 0.6.1|
+| bi2013a| QuantumMDM  (mean=logeuclid/distance=convex) | MOABB WithinSession| 2 | 0.65 | 13.00 |Quantum = True, upper_bound=7, Qiskit Aer 0.12.2 (state vector), Qiskit ML 0.6.1|
+
+
+
+
 
