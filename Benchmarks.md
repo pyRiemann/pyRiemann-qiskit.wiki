@@ -32,6 +32,10 @@ Results:
 | BNCI2014009 | QuantumMDM (Voting) | MOABB WithinSession | 10 | 0.70 | 105.60 |Quantum = True, upper_bound=7, Qiskit Aer 0.12.2 (state vector), Qiskit ML 0.6.1 |
 | BNCI2014009 | R-MDM | MOABB WithinSession | 10 | 0.76 | 135.06 | Classical RMDM |
 
+| BNCI2014009 | QuantumMDM (mean=logeuclid/distance=convex) | MOABB WithinSession | 10 | 0.79 | 25.97 |Quantum = False |
+| BNCI2014009 | QuantumMDM (mean=convex/distance=euclid) | MOABB WithinSession | 10 | 0.67 | 22.99 |Quantum = False |
+| BNCI2014009 | QuantumMDM (Voting) | MOABB WithinSession | 10 | 0.77 | 49.83 |Quantum = False |
+
 hdf5 files (rename `pdf` extension to `hdf5`):
 - [BI_Il](https://github.com/pyRiemann/pyRiemann-qiskit/files/13746007/BI_Il.pdf)
 - [BNCI2014009_quantum_True](https://github.com/pyRiemann/pyRiemann-qiskit/files/13810445/BNCI2014009_quantum_True.pdf)
