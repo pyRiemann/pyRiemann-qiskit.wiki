@@ -27,9 +27,10 @@ Results:
 | bi2015a| RG+QuantumSVM | MOABB WithinSession| 20 | 0.85 | 1.97 | XFeatureMap, Qiskit Aer 0.12.2 (state vector),Qiskit ML 0.6.1,shots=512, nfilter=2, PCA(n_components=10)|
 | bi2013a| QuantumMDM (mean=convex/distance=euclid) | MOABB WithinSession| 2 | 0.62 | 20.0 |Quantum = True, upper_bound=7, Qiskit Aer 0.12.2 (state vector), Qiskit ML 0.6.1|
 | bi2013a| QuantumMDM  (mean=logeuclid/distance=convex) | MOABB WithinSession| 2 | 0.65 | 13.00 |Quantum = True, upper_bound=7, Qiskit Aer 0.12.2 (state vector), Qiskit ML 0.6.1|
-
-
-
+| BNCI2014009 | QuantumMDM (mean=logeuclid/distance=convex) | MOABB WithinSession | 10 | 0.66 | 25.97 |Quantum = True, upper_bound=7, Qiskit Aer 0.12.2 (state vector), Qiskit ML 0.6.1 |
+| BNCI2014009 | QuantumMDM (mean=convex/distance=euclid) | MOABB WithinSession | 10 | 0.58 | 8.95 |Quantum = True, upper_bound=7, Qiskit Aer 0.12.2 (state vector), Qiskit ML 0.6.1 |
+| BNCI2014009 | QuantumMDM (Voting) | MOABB WithinSession | 10 | 0.70 | 105.60 |Quantum = True, upper_bound=7, Qiskit Aer 0.12.2 (state vector), Qiskit ML 0.6.1 |
+| BNCI2014009 | R-MDM | MOABB WithinSession | 10 | 0.76 | 135.06 | Classical RMDM |
 
 hdf5 files (rename `pdf` extension to `hdf5`):
 - [BI_Il](https://github.com/pyRiemann/pyRiemann-qiskit/files/13746007/BI_Il.pdf)
